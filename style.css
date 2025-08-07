@@ -1,0 +1,56 @@
+body{
+    background-image: url(https://i.pinimg.com/736x/49/61/e1/4961e119403e1e7490bdc91b810a6ac5.jpg);
+    background-size:cover;
+
+
+}
+
+h1{
+    color: white;
+    font-size: 61px;
+    text-align: center;
+    margin: auto;
+    text-shadow: 2px 2px 0 black, -2px 2px 0 black, -2px -2px 0 black, 2px -2px 0 black
+}
+
+img{
+    margin: 0;
+    display: flex;
+    border: solid 2px black;
+    width: 350px;
+    height: 300px;
+}
+
+.etiquetaClasse{
+    color: aqua;
+    background-color: chartreuse;
+    border: solid 2px purple;
+    font-size: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+h2{
+    font-size: 60px;
+    margin: auto;
+    color: white;
+    text-align: center;
+    background-color: white;
+    border: solid 5px black;
+    text-shadow: 4px 4px 0 black, -4px 4px 0 darkgray, -4px -4px 0 gray, 4px -4px 0 gainsboro
+}
+div{
+    margin: auto;
+    font-size: 18px;
+    color: black;
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    flex-basis: auto;
+}
+h3{
+    text-align: center;
+    margin: auto;
+    color: black;
+    background-color: gainsboro;
+    border: solid 3px black;
+    font-size: 20px;
+}
